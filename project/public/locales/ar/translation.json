@@ -1,0 +1,15 @@
+{
+    "Aleppo": "حلب",
+    "min": "الصغرى",
+    "max": "الكبرى",
+    "clear sky": "سماء صافية",
+    "few clouds": "غيوم قليلة",
+    "scattered clouds":"غيوم متفرقة",
+    "broken clouds":"غيوم متكسرة",
+    "overcast clouds": "غيوم ملبدة بالغيوم",
+    "shower rain":"زخات المطر",
+    "rain":"مطر",
+    "thunderstorm":"عاصفة رعدية",
+    "snow":"ثلج",
+    "mist":"شَبُّورَة"
+}
